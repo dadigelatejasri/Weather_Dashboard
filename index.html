@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Dashboard</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+<h1>Weather Dashboard</h1>
+
+<input type="text" placeholder="Enter City">
+<button onclick="showWeather()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function showWeather(){
+    document.getElementById("result").innerHTML =
+    "Temperature: 25°C <br> Condition: Sunny";
+}
+</script>
+
+</body>
+</html>
